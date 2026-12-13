@@ -7,7 +7,6 @@ An interface-driven Java OOP application managing products, customers, and order
 - **Repository:** https://github.com/sakthi1848/Shopping-Management-System-using-Java-OOP-Interface-Based-
 - **Main Source File:** [Main.java](https://github.com/sakthi1848/Shopping-Management-System-using-Java-OOP-Interface-Based-/blob/main/Main.java)
 - **Author Profile:** https://github.com/sakthi1848
-- **Web Showcase Hub:** https://sakthi1848.github.io/WebInterface---Projects/
 
 ## ✨ Key Features
 
@@ -48,5 +47,4 @@ java Main
 
 - **Sakthivel S**
 - **GitHub:** [@sakthi1848](https://github.com/sakthi1848)
-- **Project Hub:** [Web Projects Showcase](https://sakthi1848.github.io/WebInterface---Projects/)
 - **Department:** B.E. CSE — Cyber Security
